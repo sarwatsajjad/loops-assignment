@@ -1,6 +1,6 @@
 prices = [450, 1200, 300, 980, 75]
-highest_price=0
-lowest_price=0
+highest_price=prices[0]
+lowest_price=prices[0]
 for price in prices:
     if price > highest_price:
         highest_price=price
